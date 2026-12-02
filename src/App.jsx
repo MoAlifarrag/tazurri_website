@@ -12,6 +12,7 @@ import BackgroundEffect from './components/common/BackgroundEffect';
 import Preloader from './components/common/Preloader';
 
 import FlipbookModal from './components/common/FlipbookModal';
+import WhatsAppFloat from './components/common/WhatsAppFloat';
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -58,6 +59,7 @@ function App() {
             <Contact />
           </main>
           <Footer onOpenProfile={openFlipbook} />
+          <WhatsAppFloat />
 
           <FlipbookModal
             isOpen={isFlipbookOpen}

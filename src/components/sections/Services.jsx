@@ -12,56 +12,56 @@ const Services = () => {
             id: "01",
             name: "Brand Authority program",
             icon: <Target />,
-            img: "services/Digital-Marketing.png",
+            img: "services/Digital-Marketing.webp",
             desc: "Data-driven strategies that don't just reach audiences, but resonate with them. We turn clicks into loyal communities."
         },
         {
             id: "02",
             name: "Holly wood working Day",
             icon: <Sparkles />,
-            img: "services/Media-Production.png",
+            img: "services/Media-Production.webp",
             desc: "Cinematic storytelling that captures the essence of your brand. From concept to final cut, we create visual masterpieces."
         },
         {
             id: "03",
             name: "DevOps Architecture",
             icon: <Code2 />,
-            img: "services/Software-Solutions.png",
+            img: "services/Software-Solutions.webp",
             desc: "Robust, scalable, and beautiful code. We build the digital infrastructure that powers your business growth."
         },
         {
             id: "04",
             name: "Elite Brand identity system",
             icon: <ShieldCheck />,
-            img: "services/Public-Relations---PR.png",
+            img: "services/Public-Relations---PR.webp",
             desc: "Crafting and protecting your narrative. We build bridges between your brand and the public with strategic communication."
         },
         {
             id: "05",
             name: "Elite Transformation",
             icon: <Palette />,
-            img: "services/Branding.png",
+            img: "services/Branding.webp",
             desc: "More than a logo. We forge identities that stand the test of time and speak volumes without saying a word."
         },
         {
             id: "06",
             name: "Luxury market Domination strategy",
             icon: <Lightbulb />,
-            img: "services/Business-Development.png",
+            img: "services/Business-Development.webp",
             desc: "Strategic growth hacking. We identify opportunities and unlock new revenue streams for sustainable expansion."
         },
         {
             id: "07",
             name: "media tabloid exposure",
             icon: <Megaphone />,
-            img: "services/Offline-Marketing.png",
+            img: "services/Offline-Marketing.webp",
             desc: "Transforming physical spaces and traditional media into powerful touchpoints that drive real-world engagement."
         },
         {
             id: "08",
             name: "Entry luxury",
             icon: <Star />,
-            img: "services/Events-Planning.png",
+            img: "services/Events-Planning.webp",
             desc: "Architecting unforgettable experiences. We design, manage, and execute events that leave a lasting impact."
         }
     ];

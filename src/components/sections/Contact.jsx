@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Send, Loader2, Check } from 'lucide-react';
+import { ArrowRight, Send, Loader2, Check, MessageCircle, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { WA_TALK, PHONE_E164, PHONE_DISPLAY, EMAIL, ADDRESS, HOURS } from '../../config/site';
 
 const Contact = () => {
     const [formState, setFormState] = useState({
         name: '',
+        phone: '',
         email: '',
         interests: [],
         message: ''
@@ -12,7 +14,7 @@ const Contact = () => {
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [isSuccess, setIsSuccess] = useState(false);
 
-    const availableInterests = ["Branding", "Digital Marketing", "Media Production", "Software Dev", "PR & Strategy", "Other"];
+    const availableInterests = ["Photoshoot", "Podcast", "Reels & Content", "Branding", "Digital Marketing", "Software Dev", "Other"];
 
     const toggleInterest = (item) => {
         setFormState(prev => {
@@ -36,6 +38,7 @@ const Contact = () => {
                 },
                 body: JSON.stringify({
                     name: formState.name,
+                    phone: formState.phone,
                     email: formState.email,
                     interests: formState.interests.join(", "),
                     message: formState.message
@@ -44,10 +47,10 @@ const Contact = () => {
 
             if (response.ok) {
                 setIsSuccess(true);
-                setFormState({ name: '', email: '', interests: [], message: '' });
+                setFormState({ name: '', phone: '', email: '', interests: [], message: '' });
                 setTimeout(() => setIsSuccess(false), 5000);
             } else {
-                alert("There was an error sending your message. Please try again or contact us directly at Voyage@tazuri.net");
+                alert("There was an error sending your message. Please try again or contact us on WhatsApp +20 150 590 1225 or Voyage@tazuri.net");
             }
         } catch (error) {
             alert("Network error. Please try again later.");
@@ -86,8 +89,21 @@ const Contact = () => {
 
                         <div className="space-y-6">
                             <h4 className="text-white text-sm uppercase tracking-widest opacity-70">Contact Directly</h4>
+                            <a
+                                href={WA_TALK}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#8ba888] text-black font-bold uppercase tracking-widest text-sm hover:bg-white transition-colors"
+                            >
+                                <MessageCircle size={18} /> Chat on WhatsApp
+                            </a>
                             <div className="flex flex-col gap-4 text-xl font-light text-gray-300">
-                                <a href="mailto:Voyage@tazuri.net" className="hover:text-[#8ba888] transition-colors w-fit">Voyage@tazuri.net</a>
+                                <a href={`tel:${PHONE_E164}`} className="flex items-center gap-3 hover:text-[#8ba888] transition-colors w-fit"><Phone size={18} />{PHONE_DISPLAY}</a>
+                                <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 hover:text-[#8ba888] transition-colors w-fit"><Mail size={18} />{EMAIL}</a>
+                            </div>
+                            <div className="flex flex-col gap-3 text-base text-gray-400">
+                                <p className="flex items-start gap-3"><MapPin size={18} className="mt-1 shrink-0" />{ADDRESS}</p>
+                                <p className="flex items-center gap-3"><Clock size={18} />{HOURS}</p>
                             </div>
                         </div>
                     </div>
@@ -121,11 +137,24 @@ const Contact = () => {
 
                                 <div className="group">
                                     <label className="block text-xs uppercase tracking-widest text-gray-500 mb-2 group-focus-within:text-[#8ba888] transition-colors">
-                                        Email Address
+                                        Phone / WhatsApp
+                                    </label>
+                                    <input
+                                        type="tel"
+                                        required
+                                        value={formState.phone}
+                                        onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
+                                        className="w-full bg-transparent border-b border-white/20 py-4 text-2xl md:text-3xl text-white focus:outline-none focus:border-[#8ba888] transition-colors placeholder-white/10 font-serif"
+                                        placeholder="01xxxxxxxxx"
+                                    />
+                                </div>
+
+                                <div className="group">
+                                    <label className="block text-xs uppercase tracking-widest text-gray-500 mb-2 group-focus-within:text-[#8ba888] transition-colors">
+                                        Email Address (Optional)
                                     </label>
                                     <input
                                         type="email"
-                                        required
                                         value={formState.email}
                                         onChange={(e) => setFormState({ ...formState, email: e.target.value })}
                                         className="w-full bg-transparent border-b border-white/20 py-4 text-2xl md:text-3xl text-white focus:outline-none focus:border-[#8ba888] transition-colors placeholder-white/10 font-serif"

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, MessageCircle } from 'lucide-react';
+import { WA_CONSULT } from '../../config/site';
 
 const Hero = () => {
     return (
@@ -78,8 +79,17 @@ const Hero = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 1 }}
-                    className="shrink-0 pb-6 w-full flex flex-col items-center relative z-10"
+                    className="shrink-0 pb-6 w-full flex flex-col items-center gap-3 relative z-10"
                 >
+                    <a
+                        href={WA_CONSULT}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-6 py-4 md:px-12 md:py-4 rounded-full border border-[#8ba888] text-[#0a0a0a] hover:bg-[#8ba888] hover:text-white transition-colors duration-500 w-full md:w-auto flex justify-center items-center gap-3 text-lg md:text-[13px] tracking-[0.2em] font-medium uppercase"
+                    >
+                        <MessageCircle size={20} />
+                        Free Consultation
+                    </a>
                     <a
                         href="#vision"
                         className="group relative px-6 py-5 md:px-12 md:py-4 bg-[#0a0a0a] hover:bg-[#8ba888] rounded-full transition-colors duration-500 shadow-xl hover:shadow-2xl hover:shadow-[#8ba888]/20 w-full md:w-auto flex justify-center overflow-hidden"

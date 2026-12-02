@@ -33,7 +33,7 @@ const Partners = () => {
 
                             {/* The Logos Image */}
                             <img
-                                src="/assets/Clients.png"
+                                src="/assets/Clients.webp"
                                 alt="Success Partners"
                                 className="w-full h-auto object-contain relative z-20 grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105"
                             />

@@ -15,7 +15,7 @@ const Forces = () => {
         {
             title: "The Visionary",
             role: "Strategy & Foresight",
-            img: "Vision-man.png",
+            img: "Vision-man.webp",
             text: "Transcending boundaries, he doesn't just predict the future—he architects it. With the eyes of a hawk and the mind of a grandmaster, he sees paths others fear to tread.",
             competencies: ["Strategic Foresight", "Market Disruption", "Brand Evolution"],
             color: "#8ba888"
@@ -23,7 +23,7 @@ const Forces = () => {
         {
             title: "The Authority",
             role: "Operations & Command",
-            img: "Operation-Woman.png",
+            img: "Operation-Woman.webp",
             text: "The pulse of execution. She commands presence with absolute certainty, ensuring every detail aligns with the royal standard. Chaos is not an option.",
             competencies: ["Operational Excellence", "Team Leadership", "Process Optimization"],
             color: "#a89f88"
@@ -31,7 +31,7 @@ const Forces = () => {
         {
             title: "The Artisan",
             role: "Design & Aesthetics",
-            img: "Technical-Woman.png",
+            img: "Technical-Woman.webp",
             text: "Crafting silence into statements. Her obsession with perfection is the heartbeat of every creation. She turns raw concepts into emotional masterpieces.",
             competencies: ["Creative Direction", "UI/UX Design", "Motion Graphics"],
             color: "#889aa8"
@@ -39,7 +39,7 @@ const Forces = () => {
         {
             title: "The Architect",
             role: "Technology & Structure",
-            img: "Coding-Man.png",
+            img: "Coding-Man.webp",
             text: "Turning complexity into seamless dominance. He speaks the language of tomorrow's intelligence, building the unbreakable skeletons of our digital empire.",
             competencies: ["Full-Stack Development", "Cloud Infrastructure", "System Security"],
             color: "#a8888b"
